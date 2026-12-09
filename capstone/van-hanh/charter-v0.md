@@ -81,12 +81,8 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
-
-> Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): <...>
-> - Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: <link capstone/khung-ai/xep-loai-rui-ro.csv>
-> - Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: <...>
-> - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
-> - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
+- Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): CaseCo hoạt động ở Việt Nam và EU (Berlin, sắp mở Ba Lan), nên chịu cả Luật AI 134/2025 của Việt Nam và EU AI Act. Bốn hệ thống A11–A14 nằm ngoài phạm vi EU theo Điều 2, với giả định công cụ và đầu ra chỉ dùng nội bộ ở Việt Nam; nếu đầu ra được dùng ở EU thì phải rà lại.
+- Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: EU: 3 hệ thống rủi ro cao (A05 Phát hiện cuốc xe gian lận và A08 SafeScore theo Phụ lục III điểm 4(b); A10 DriverFast theo Phụ lục III điểm 4(a)). VN: 0 hệ thống rủi ro cao, vì cả ba không thuộc danh mục QĐ 33/2026. Hai luật xếp khác nhau ở cả ba vì Phụ lục III của EU bao trùm quản lý lao động và tuyển dụng, còn danh mục của Việt Nam thì không. A05 và A08 còn phụ thuộc giả định tài xế thuộc phạm vi quản lý lao động (chờ Pháp chế xác nhận). Chi tiết: capstone/khung-ai/xep-loai-rui-ro.csv
+- Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: Chủ hệ thống (cột owner_tuan_thu) lập hồ sơ phân loại, ví dụ Trưởng phòng Quản lý rủi ro cho A05, Trưởng phòng Vận hành tài xế cho A08, Trưởng phòng Tuyển dụng tài xế cho A10. Trưởng phòng Pháp chế rà và ký, nên Pháp chế chịu trách nhiệm xác nhận cuối cùng. Với hệ thống do chính Pháp chế làm chủ (A13) thì Giám đốc Vận hành ký để giữ tính độc lập.
+- Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): EU-RM (quản lý rủi ro, Điều 9), EU-HO (giám sát của con người, Điều 14) và EU-LOG (tự ghi nhật ký sự kiện, Điều 12), vì cả ba áp dụng cho mọi hệ thống rủi ro cao của CaseCo với vai nhà cung cấp. Hạn luật là 2/12/2027; hạn nội bộ là cuối tháng 11/2027 (trước hạn luật vài ngày) để dự phòng.
+- Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: Dùng cả hai. NIST AI RMF để tổ chức công việc hằng ngày theo Govern, Map, Measure, Manage. ISO/IEC 42001 là hệ thống quản lý có thể được chứng nhận, giúp tổ chức việc tuân thủ và làm bằng chứng quản trị với khách hàng như hãng taxi ở Berlin, nhưng không thay thế đánh giá sự phù hợp theo EU AI Act. Câu hỏi cho Pháp chế: mức độ chứng nhận ISO/IEC 42001 có thể được công nhận trong hồ sơ tuân thủ EU AI Act đến đâu.
