@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Viết lập luận hai phía cho U02 SafeScore và U06 Phát hiện gian lận trong `ngay-08/tranh-luan.md`, tách dữ kiện của thẻ khỏi giả định và chuyển các điều chưa biết (tài xế có phải người lao động không, có người xem xét thật không) thành câu hỏi cho Pháp chế.
 - Điều học được: Profiling chỉ chặn ngoại lệ Điều 6(3), không tự đưa hệ thống vào Phụ lục III; phải khớp Phụ lục III trước rồi mới xét ngoại lệ.
+
+### @CapybaraSlayer96
+
+- Việc đã làm: Lượt 1, 4, 7: xếp bậc EU cho 6 tình huống (`bac-eu.csv`), xác định vai CaseCo và bậc EU kèm căn cứ cho 10 thẻ trong `ma-tran.csv`, viết ghi chép `lab-8.md`.
+- Điều học được: Bậc EU đi theo mục đích sử dụng, không theo công nghệ: cùng là khuôn mặt nhưng FaceCheck đối chiếu 1:1 chỉ ở bậc tối thiểu (Phụ lục III điểm 1(a) không gồm xác minh), còn MoodCam suy luận cảm xúc ở nơi làm việc thì bị cấm theo Điều 5.
