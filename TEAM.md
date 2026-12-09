@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | iat-123 | | | Chu trình 3: `nist.csv`. Lab 8 bước 5: `tranh-luan.md` (U02, U06). Capstone: bổ sung `EU-LOG` vào `xep-loai-rui-ro.csv` và mục "Tuân thủ pháp luật về AI" trong Charter |
 | 2 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Chủ fork (lượt 0). Lượt 2: Chu trình 2, `so-sanh.csv`. Lượt 5: Lab 8 bước 3–4, mức VN, nghĩa vụ, quyết định trong `ma-tran.csv`. Lượt 8: capstone, `xep-loai-rui-ro.csv` và `danh-muc-ai.csv` |
 
 ## Vai trong ba chu trình và Lab 8
@@ -28,7 +28,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @iat-123
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết lập luận hai phía cho U02 SafeScore và U06 Phát hiện gian lận trong `ngay-08/tranh-luan.md`, tách dữ kiện của thẻ khỏi giả định và chuyển các điều chưa biết (tài xế có phải người lao động không, có người xem xét thật không) thành câu hỏi cho Pháp chế.
+- Điều học được: Profiling chỉ chặn ngoại lệ Điều 6(3), không tự đưa hệ thống vào Phụ lục III; phải khớp Phụ lục III trước rồi mới xét ngoại lệ.
