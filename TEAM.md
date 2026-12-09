@@ -38,3 +38,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Lượt 1, 4, 7: xếp bậc EU cho 6 tình huống (`bac-eu.csv`), xác định vai CaseCo và bậc EU kèm căn cứ cho 10 thẻ trong `ma-tran.csv`, viết ghi chép `lab-8.md`.
 - Điều học được: Bậc EU đi theo mục đích sử dụng, không theo công nghệ: cùng là khuôn mặt nhưng FaceCheck đối chiếu 1:1 chỉ ở bậc tối thiểu (Phụ lục III điểm 1(a) không gồm xác minh), còn MoodCam suy luận cảm xúc ở nơi làm việc thì bị cấm theo Điều 5.
+
+  ### doanlong9304
+
+- Việc đã làm: đối chiếu các tình huống của CaseCo với EU AI Act và Luật Trí tuệ nhân tạo Việt Nam, rồi điền mức rủi ro, căn cứ, nghĩa vụ chính, người phụ trách và hạn hoàn thành. Dùng danh mục Ngày 7 của nhóm, rà lại các trường hợp DriverFast, MoodCam và PayLater, đồng thời kiểm tra cả mã lẫn tên để tránh ghép nhầm FaceCheck với trợ lý lập trình.
+- Điều học được: Trước khi xếp mức rủi ro, cần xác định luật nào áp dụng, hệ thống được dùng vào việc gì và ai chịu trách nhiệm ở từng thị trường. Em cũng học được rằng script có thể báo đạt dù tên hệ thống bị ghép sai, vì vậy cần đối chiếu kết quả với danh mục gốc
