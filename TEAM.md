@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @CapybaraSlayer96
+
+- Việc đã làm: Lượt 1, 4, 7: xếp bậc EU cho 6 tình huống (`bac-eu.csv`), xác định vai CaseCo và bậc EU kèm căn cứ cho 10 thẻ trong `ma-tran.csv`, viết ghi chép `lab-8.md`.
+- Điều học được: Bậc EU đi theo mục đích sử dụng, không theo công nghệ: cùng là khuôn mặt nhưng FaceCheck đối chiếu 1:1 chỉ ở bậc tối thiểu (Phụ lục III điểm 1(a) không gồm xác minh), còn MoodCam suy luận cảm xúc ở nơi làm việc thì bị cấm theo Điều 5.
