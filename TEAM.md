@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: onlyVSF
 - **Lớp**: L3 - Track5
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**: Nhóm BaChiEm
 
 ## Thành viên
 
