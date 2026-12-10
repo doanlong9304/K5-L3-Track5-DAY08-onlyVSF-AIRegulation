@@ -8,6 +8,8 @@
 
 Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 8 và capstone vào cột Phân công.
 
+> **Ghi chú:** Cột "Họ và tên" và "MSSV" của thành viên được điền theo yêu cầu của labcoach, nên khác với hướng dẫn mặc định ở trên (để trống trên fork công khai).
+
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | iat-123 | Trần Văn Tài | 2A202603506 | Chu trình 3: `nist.csv`. Lab 8 bước 5: `tranh-luan.md` (U02, U06). Capstone: bổ sung `EU-LOG` vào `xep-loai-rui-ro.csv` và mục "Tuân thủ pháp luật về AI" trong Charter |
