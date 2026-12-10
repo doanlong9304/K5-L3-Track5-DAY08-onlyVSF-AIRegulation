@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | iat-123 | | | Chu trình 3: `nist.csv`. Lab 8 bước 5: `tranh-luan.md` (U02, U06). Capstone: bổ sung `EU-LOG` vào `xep-loai-rui-ro.csv` và mục "Tuân thủ pháp luật về AI" trong Charter |
+| 1 | iat-123 | Trần Văn Tài | 2A202603506 | Chu trình 3: `nist.csv`. Lab 8 bước 5: `tranh-luan.md` (U02, U06). Capstone: bổ sung `EU-LOG` vào `xep-loai-rui-ro.csv` và mục "Tuân thủ pháp luật về AI" trong Charter |
 | 2 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Chủ fork (lượt 0). Lượt 2: Chu trình 2, `so-sanh.csv`. Lượt 5: Lab 8 bước 3–4, mức VN, nghĩa vụ, quyết định trong `ma-tran.csv`. Lượt 8: capstone, `xep-loai-rui-ro.csv` và `danh-muc-ai.csv` |
 | 3 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Lượt 1: Chu trình 1, `bac-eu.csv`. Lượt 4: Lab 8 bước 1–2, vai và bậc EU (`vai_caseco`, `bac_eu`, `can_cu_eu`) trong `ma-tran.csv`. Lượt 7: Lab 8 bước 6, ghi chép `lab-8.md` |
 
